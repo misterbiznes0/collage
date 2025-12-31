@@ -1,0 +1,489 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #f2f4f8, #e6ecff);
+    color: #333;
+}
+
+/* Шапка */
+header {
+    background: #1f4aa8;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.header-text h1 {
+    font-size: 2em;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.header-text p {
+    font-size: 1.2em;
+    text-align: center;
+    margin: 0;
+}
+
+/* Навигация */
+nav {
+    background: #ffffffcc;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: #1f4aa8;
+    background: #ffffff;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #1f4aa8;
+    color: rgb(255, 255, 255);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Логотип */
+@keyframes logo-pulse {
+  0%, 100% { transform: scale(0.8); }
+  50% { transform: scale(0.88); } /* чуть увеличиваем */
+}
+
+.logo-animate {
+  animation: logo-pulse 2s ease-in-out infinite;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    animation: logo-pulse 2s ease-in-out infinite;
+}
+
+/* Основной контент */
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #1f4aa8;
+}
+
+/* Кнопки */
+.button {
+    padding: 12px 24px;
+    background: linear-gradient(45deg, #6a5acd, #00ffff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Логотипы партнеров */
+.logos span {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: #e6f0ff;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.logos span:hover {
+    background: #1f4aa8;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Футер */
+footer {
+    background: #1f4aa8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.partner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #f0f4ff;
+  padding: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.partner-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.partner:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.partner-logo:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+.partner p {
+  margin: 0;
+  font-weight: bold;
+  color: #1f4aa8;
+}
+#courses {
+    margin-top: 40px;
+}
+
+.course {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.course-logo {
+    width: 80px;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.course h3 {
+    color: #1f4aa8;
+}
+
+.course p {
+    margin: 8px 0;
+}
+
+.course .button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #6a5acd, #00ffff);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.course .button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+#projects {
+    margin-top: 40px;
+}
+
+#projects h2 {
+    color: #1f4aa8;
+    margin-bottom: 15px;
+}
+
+#projects h3 {
+    color: #3457a1;
+    margin-top: 20px;
+}
+
+#projects ul {
+    list-style: disc inside;
+    margin-left: 0;
+    padding-left: 20px;
+}
+
+#projects li {
+    margin-bottom: 8px;
+}
+
+#projects p {
+    margin: 10px 0;
+}
+
+#projects .button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #6a5acd, #00ffff);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#projects .button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.tech-blocks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.tech-card, .tech-card-simple {
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: #f0f4ff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-card {
+    border: 2px solid #1f4aa8; /* рамка для Roboflow и Google Colab */
+    flex: 1 1 200px; /* адаптивная ширина */
+}
+
+.tech-card-simple {
+    flex: 1 1 200px; /* остальные технологии просто карточки без рамки */
+}
+
+.tech-card:hover, .tech-card-simple:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.tech-card b, .tech-card-simple b {
+    display: block;
+    margin-bottom: 5px;
+    color: #1f4aa8;
+}
+.modules-blocks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.module-card {
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: #e6f0ff;
+    border: 2px solid #1f4aa8;
+    flex: 1 1 220px; /* адаптивная ширина */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.module-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.module-card b {
+    display: block;
+    margin-bottom: 5px;
+    color: #1f4aa8;
+}
+.gallery-row {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery-column {
+    flex: 1 1 30%;          /* все колонки одинаковой ширины */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.gallery-column h3 {
+    text-align: center;
+    color: #1f4aa8;
+    margin-bottom: 10px;
+}
+
+/* Универсальный стиль для всех изображений в галерее */
+.gallery-column img {
+    width: 100%;             /* растягиваем на всю ширину колонки */
+    aspect-ratio: 4/3;       /* одинаковое соотношение сторон для всех изображений */
+    object-fit: cover;       /* обрезает лишнее, сохраняет центр картинки */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-column img:hover {
+    transform: scale(1.05);
+}
+.plans-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: nowrap;  /* блоки в одной строке */
+  justify-content: space-between;
+}
+
+.plan-card {
+  flex: 0 0 25%; 
+  background: #f0f4ff;
+  border: 2px solid #1f4aa8;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.plan-card h3 {
+  color: #1f4aa8;
+  margin-bottom: 10px;
+}
+
+.plan-card p {
+  margin: 0;
+  font-weight: bold;
+}
+.resources-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: nowrap; /* три блока в одной строке */
+  justify-content: space-between;
+}
+
+.resource-card {
+  flex: 0 0 25%; /* фиксированная ширина для трёх блоков */
+  background: #f0f4ff;
+  border: 2px solid #1f4aa8;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.resource-card h3 {
+  color: #1f4aa8;
+  margin-bottom: 10px;
+}
+
+.resource-card p {
+  margin: 0;
+}
+/* Подвал на всю ширину */
+#footer {
+    width: 100%;
+    background: #1f4aa8;
+    color: white;
+    padding: 30px 20px;
+    font-size: 16px;
+}
+
+/* Контейнер контента по центру с максимальной шириной */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;   /* максимальная ширина контента */
+    margin: 0 auto;      /* центрирование */
+    gap: 20px;
+    padding: 0 20px;     /* внутренние отступы */
+}
+
+.footer-info h3 {
+    margin: 0 0 10px;
+}
+
+.footer-info p,
+.footer-info a {
+    margin: 4px 0;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-info a:hover {
+    text-decoration: underline;
+}
+
+.footer-socials {
+    text-align: center;
+}
+
+.footer-socials h4 {
+    margin-bottom: 8px;
+}
+
+.footer-socials a {
+    display: inline-block;
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #dde6ff;
+}
+
+.footer-bottom {
+    font-size: 14px;
+    padding-top: 10px;
+    border-top: 1px solid #ffffff55;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
